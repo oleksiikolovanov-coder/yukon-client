@@ -1,0 +1,17 @@
+LCT-RESOLVE 1
+exe 77485627b4ef17f92819318050d501e171c7ab84ceffe5091b973b9e29f9cc98
+engine 1.2.57
+game sa
+build sa-1.0us
+variant hoodlum
+detect memory
+ep 00424570
+state on
+cap overlay on
+cap spawner on
+cap addons on
+cap memory on
+cap pools on
+cap asi on
+cap guards on 4/4
+end

@@ -1,0 +1,7 @@
+<root>
+    <internet_servers11>
+        <server bKeepFlag="0" bPassworded="0" flags="0" httpPort="0" ip="127.0.0.1" nMaxPlayers="0" nPing="9999" nPlayers="0" port="22003" strGameMode="" strMap="" strName="127.0.0.1:22003" strVersion="" uiNoReplyCount="0">127.0.0.1</server>
+        <server bKeepFlag="0" bPassworded="0" flags="0" httpPort="0" ip="79.108.161.23" nMaxPlayers="0" nPing="9999" nPlayers="0" port="22003" strGameMode="" strMap="" strName="79.108.161.23:22003" strVersion="" uiNoReplyCount="0">79.108.161.23</server>
+        <server bKeepFlag="0" bPassworded="0" flags="0" httpPort="0" ip="192.168.0.192" nMaxPlayers="0" nPing="9999" nPlayers="0" port="22003" strGameMode="" strMap="" strName="192.168.0.192:22003" strVersion="" uiNoReplyCount="0">192.168.0.192</server>
+    </internet_servers11>
+</root>
