@@ -1,4 +1,0 @@
-17:59:23 - [DEBUG] BeginEventLog
-17:59:23 - [DEBUG] GetGamePath: Using bundled GTA at 'C:\Users\oleks\Desktop\client\Bin'
-17:59:23 - [DEBUG] [7208] CInstallManager - _ShowCrashFailDialog called
-17:59:26 - [DEBUG] Loader - Finishing
