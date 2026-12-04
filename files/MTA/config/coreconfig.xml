@@ -125,7 +125,7 @@
         <snow_deformation>1</snow_deformation>
         <winter_3d_snow>0</winter_3d_snow>
         <winter_screen_snow>0</winter_screen_snow>
-        <graphics_preset>0</graphics_preset>
+        <graphics_preset>2</graphics_preset>
         <native_entity_shading>0</native_entity_shading>
     </settings>
     <binds>
