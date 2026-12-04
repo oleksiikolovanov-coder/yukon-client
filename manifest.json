@@ -1,18 +1,12 @@
 {
-  "version": "2026.12.04.1657",
-  "updatedAt": "2026-12-04T16:57:00.480942+00:00",
+  "version": "2026.12.04.1721",
+  "updatedAt": "2026-12-04T17:21:49.905434+00:00",
   "files": [
     {
       "path": "anim/anim.img",
       "size": 10942464,
       "sha256": "bdde1f918fb12e4b4b9e46927f8a0281b6d80b85551b716e74cca68c6c9138ae",
       "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/anim/anim.img"
-    },
-    {
-      "path": "anim/cuts.img",
-      "size": 270096384,
-      "sha256": "28d9b9002ac5479106c06ce0fc390120f24e0ac2a2395517badbcbd0adf502cb",
-      "url": "https://github.com/oleksiikolovanov-coder/yukon-client/releases/download/client-assets/anim__cuts.img__28d9b900"
     },
     {
       "path": "anim/ped.ifp",
@@ -157,12 +151,6 @@
       "size": 0,
       "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
       "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/audio/streams/CR"
-    },
-    {
-      "path": "audio/streams/CUTSCENE",
-      "size": 133519190,
-      "sha256": "9f8738ce813caf576851111b6f82122c45a5ad687442e85c0e73cbe6ae0bf582",
-      "url": "https://github.com/oleksiikolovanov-coder/yukon-client/releases/download/client-assets/audio__streams__CUTSCENE__9f8738ce"
     },
     {
       "path": "audio/streams/DS",
@@ -3187,12 +3175,6 @@
       "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/models/coll/weapons.col"
     },
     {
-      "path": "models/cutscene.img",
-      "size": 26947584,
-      "sha256": "e065f1b47ec81736e19762d1fa50ae207e51f782acb74778b80efba931092643",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/models/cutscene.img"
-    },
-    {
       "path": "models/effects.fxp",
       "size": 616708,
       "sha256": "23000555e825e31f92aac477eacd11e9e87cbb525504862433a8f5e879d08eb4",
@@ -3761,18 +3743,6 @@
       "size": 173,
       "sha256": "7fab15f95572f1cb226895a36846c0059fb133823b50bcb3d205b1e98150f4b8",
       "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/mods/deathmatch/priv/server-ids.xml"
-    },
-    {
-      "path": "movies/GTAtitles.mpg",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/movies/GTAtitles.mpg"
-    },
-    {
-      "path": "movies/Logo.mpg",
-      "size": 0,
-      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/main/files/movies/Logo.mpg"
     },
     {
       "path": "MTA/atmosphere/Moon.png",
