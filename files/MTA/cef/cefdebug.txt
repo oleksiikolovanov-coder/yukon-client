@@ -1,2 +1,2 @@
-[11552:4476:1205/174202.815:WARNING:chrome\browser\signin\account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
-[15268:31284:1205/174203.650:ERROR:ui\gl\direct_composition_support.cc:625] AMD VideoProcessorGetOutputExtension failed: Параметр задан неверно. (0x80070057)
+[27564:13544:1204/175826.297:WARNING:chrome\browser\signin\account_consistency_mode_manager.cc:74] Desktop Identity Consistency cannot be enabled as no OAuth client ID and client secret have been configured.
+[27032:25680:1204/175826.625:ERROR:ui\gl\direct_composition_support.cc:625] AMD VideoProcessorGetOutputExtension failed: Параметр задан неверно. (0x80070057)
