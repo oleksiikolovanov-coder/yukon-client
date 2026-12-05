@@ -1592,6 +1592,19 @@ float Moon(in float2 coord)
 ////////////////////////////////////////////////////////////////////////////////////
 float4 PS_DX1(VS_OUTPUT_POST IN, float2 vPos : VPOS) : COLOR
 {
+   // Motivation: [SKY] Enable=false in enbseries.ini already delegates sky rendering to GTA:SA's
+   // native winter timecyc sky. SA_DirectX 2.0's PS_DX1 fog/sky replacement computed an unclamped
+   // f0 = pow(lerp(1.0, pow(d0, 117000.0), -1.0/exp(p2/250.0)), -1000.0), which collapses to 1.0
+   // whenever MTA:SA swaps/clears the depth buffer or MatrixInverseVPRotation for a frame,
+   // overwriting 100% of the 3D world and player with a solid dark-blue sky gradient.
+   // Returning SamplerColor directly eliminates the flickering blue-screen bug permanently and
+   // saves a full-screen post-process pass on ENB.
+   return tex2D(SamplerColor, IN.txcoord.xy);
+}
+
+#if 0
+float4 PS_DX1_DISABLED(VS_OUTPUT_POST IN, float2 vPos : VPOS) : COLOR
+{
    float t = GameTime;
    float tf = CalculateGameTime(t);   
    float tf2 = CalculateGameTime0(t);    
@@ -1731,6 +1744,7 @@ float4 PS_DX1(VS_OUTPUT_POST IN, float2 vPos : VPOS) : COLOR
 //---------------------------------------------------------------------------------		  
 	return r0;
 }
+#endif
 
 ////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////SA_DirectX/////////////////////////////////////
