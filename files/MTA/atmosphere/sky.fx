@@ -112,6 +112,21 @@ float4 PS_Sky(PSInput IN) : COLOR0
     float depth = FetchDepth(IN.TexCoord);
     clip(depth - 0.99982);
 
+    // Why: this quad is drawn with AlphaBlendEnable=FALSE over the whole viewport and relies ONLY on the
+    // readable depth copy to know which pixels are sky. Whenever that copy is stale/cleared for a frame
+    // (Z-clear between the scene and our pass, device reset, driver quirk on iGPUs) every pixel reads
+    // "far plane", so the whole screen - map AND the player - was overwritten by this dark night-sky colour
+    // and flickered back when depth recovered. A real sky-only view never has geometry at ALL of these
+    // probe points (the ped / ground / buildings always cover at least one of them), so if every probe
+    // reads far-plane the depth data is unreliable: draw nothing and let GTA's own native sky show through.
+    float dC = FetchDepth(float2(0.50, 0.50));
+    float dB = FetchDepth(float2(0.50, 0.78));
+    float dL = FetchDepth(float2(0.20, 0.72));
+    float dR = FetchDepth(float2(0.80, 0.72));
+    float dT = FetchDepth(float2(0.50, 0.30));
+    float minProbe = min(min(dC, dB), min(dL, min(dR, dT)));
+    clip((0.99982 - minProbe) - 0.00001);
+
     // Reconstruct normalized world-space view ray from camera basis
     float2 ndc = float2(IN.TexCoord.x * 2.0 - 1.0, 1.0 - IN.TexCoord.y * 2.0);
     float3 viewDir = normalize(
