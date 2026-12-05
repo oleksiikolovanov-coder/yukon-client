@@ -1599,6 +1599,14 @@ float4 PS_DX1(VS_OUTPUT_POST IN, float2 vPos : VPOS) : COLOR
    float2 coord = IN.txcoord.xy;
    float4 r0 = tex2D(SamplerColor, coord.xy);
    float  d0 = tex2D(SamplerDepth, coord.xy).x;
+   // Motivation: In MTA:SA, when the readable depth buffer is temporarily cleared/swapped
+   // for a frame, SamplerDepth reads 1.0 across the entire viewport (including the ground
+   // and player center), causing PS_DX1 to overwrite the entire 3D world and player with
+   // a solid dark-blue night sky gradient. Bail out cleanly whenever depth is blanked.
+   float  dCenter = tex2D(SamplerDepth, float2(0.5, 0.5)).x;
+   float  dBottom = tex2D(SamplerDepth, float2(0.5, 0.9)).x;
+   if (d0 >= 0.9999 && dCenter >= 0.9999 && dBottom >= 0.9999)
+       return r0;
    float4 wpos = WorldPos(coord);
    float3 colorS = ColorTop();  
 //Sky------------------------------------------------------------------------------	
