@@ -1,7 +1,7 @@
 {
   "engine": "unity",
-  "version": "2026.12.10.1136",
-  "updatedAt": "2026-12-10T11:36:53.044284+00:00",
+  "version": "2026.12.10.1242",
+  "updatedAt": "2026-12-10T12:42:12.773102+00:00",
   "packs": [
     {
       "id": "pack_ui",
@@ -33,847 +33,847 @@
       "path": "D3D12/D3D12Core.dll",
       "size": 4725304,
       "sha256": "625bd40005b1c3708695d5256ecf230d278e6b8edba5a88af70f3d91324f3052",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/D3D12/D3D12Core.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/D3D12/D3D12Core.dll"
     },
     {
       "path": "MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll",
       "size": 7833008,
       "sha256": "8e191e62d20de4626477bf1e8a48c95c75293a21cc408258bcc983c2e7020594",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/EmbedRuntime/mono-2.0-bdwgc.dll"
     },
     {
       "path": "MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll",
       "size": 611248,
       "sha256": "4d12e373c8015aea0812cb69b29085f1649bb14f1e5f4382ae94e1318997fbe0",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/EmbedRuntime/MonoPosixHelper.dll"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser",
       "size": 1605,
       "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/2.0/Browsers/Compat.browser"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx",
       "size": 60575,
       "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/2.0/DefaultWsdlHelpGenerator.aspx"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/2.0/machine.config",
       "size": 29066,
       "sha256": "e91782a27fa39fc6c1d6ee8b08529f5d35052310d0006034b878eb04b8f2af30",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/2.0/machine.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/2.0/machine.config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/2.0/settings.map",
       "size": 2622,
       "sha256": "49c6160f9d54af4270a3b4e997fc4a8301f79b9e2070118fa46ddbcbbc44f9a2",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/2.0/settings.map"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/2.0/settings.map"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/2.0/web.config",
       "size": 11635,
       "sha256": "cf2b54339e069b9e42f7d6795eecbf562c50c1011f4ca8f65f578fe52d97ff92",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/2.0/web.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/2.0/web.config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser",
       "size": 1605,
       "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.0/Browsers/Compat.browser"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx",
       "size": 60575,
       "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.0/DefaultWsdlHelpGenerator.aspx"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.0/machine.config",
       "size": 33598,
       "sha256": "e60aec2c5115d65b3acb3c55ea21576dbd770f579166c017125571e46ae560ed",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.0/machine.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.0/machine.config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.0/settings.map",
       "size": 2622,
       "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.0/settings.map"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.0/settings.map"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.0/web.config",
       "size": 18802,
       "sha256": "e38bb8cc68fe5b4edecdfd288d094b9e8ced7629039b2a347682aba0d8bd7492",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.0/web.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.0/web.config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser",
       "size": 1605,
       "sha256": "8a1082057ac5681dcd4e9c227ed7fb8eb42ac1618963b5de3b65739dd77e2741",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.5/Browsers/Compat.browser"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx",
       "size": 60575,
       "sha256": "751861040b69ea63a3827507b7c8da9c7f549dc181c1c8af4b7ca78cc97d710a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.5/DefaultWsdlHelpGenerator.aspx"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.5/machine.config",
       "size": 34056,
       "sha256": "ee950004b576fb28dc85f4b0435ed04bf96612de2e8b53be84d07afe85a0de6c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.5/machine.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.5/machine.config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.5/settings.map",
       "size": 2622,
       "sha256": "ce1db1ad8a9512073164e3eccdc193f7eda036e1a9733caec4635de21b2865c8",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.5/settings.map"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.5/settings.map"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/4.5/web.config",
       "size": 18811,
       "sha256": "c4cbddd4fd9347b58cc5a72b36dc4ba1ad2bb699e65869d05cd3fb9865f0d824",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/4.5/web.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/4.5/web.config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/browscap.ini",
       "size": 311984,
       "sha256": "4ddd50f31fb968f30bedefc253a46dc3f2890192d05cdaa9e0a64a056eee807e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/browscap.ini"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/browscap.ini"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/config",
       "size": 3815,
       "sha256": "5776169973a26a387b8b3e5c0f2301a7ab9a6dd7c7d3efa22a96abc47fbf8662",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/config"
     },
     {
       "path": "MonoBleedingEdge/etc/mono/mconfig/config.xml",
       "size": 25817,
       "sha256": "0c56e34c69124510fa8c19e7b4c2ca6c1c4ff460ae19f798dd0ca035809e396d",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/MonoBleedingEdge/etc/mono/mconfig/config.xml"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/MonoBleedingEdge/etc/mono/mconfig/config.xml"
     },
     {
       "path": "UnityCrashHandler64.exe",
       "size": 1669552,
       "sha256": "72d4068b60949674045c2e07469e2eb6553aed1c85f5df60bcc2b8423562f184",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/UnityCrashHandler64.exe"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/UnityCrashHandler64.exe"
     },
     {
       "path": "UnityPlayer.dll",
       "size": 36913584,
       "sha256": "b734a6782a712da6a526084524ed932fd025c59bb752acdbc90bf06ca4f160c5",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/UnityPlayer.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/UnityPlayer.dll"
     },
     {
       "path": "YukonRP.exe",
       "size": 667136,
       "sha256": "281a43f39d6083eaa0f2c2cb496ee53b62b62123dd20c1f52d7a4591cf615ae1",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP.exe"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP.exe"
     },
     {
       "path": "YukonRP_Data/app.info",
       "size": 15,
       "sha256": "1512d03595611a353c0cc808e139cadf7ffd4c8f48ff758aecb01a78436fa369",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/app.info"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/app.info"
     },
     {
       "path": "YukonRP_Data/boot.config",
       "size": 156,
       "sha256": "503e302088c49d76ec62ba34a46fdb599c98f88e96c14a732495acfdb2a18f84",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/boot.config"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/boot.config"
     },
     {
       "path": "YukonRP_Data/globalgamemanagers",
       "size": 38932,
       "sha256": "7ffe9c72ef622e636d5661e8c7f0a500473598239d3228143d5b29e23acb7289",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/globalgamemanagers"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/globalgamemanagers"
     },
     {
       "path": "YukonRP_Data/globalgamemanagers.assets",
       "size": 299572,
       "sha256": "e4a61f19d9bd0b14ad209e3a87cee1416dce0357fee0d5e7aea2c1813034aa4a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/globalgamemanagers.assets"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/globalgamemanagers.assets"
     },
     {
       "path": "YukonRP_Data/globalgamemanagers.assets.resS",
       "size": 2796240,
       "sha256": "39dd38fcd8dd95d41d6d55fe16a448d29fe2c31d9a162c825c24c6d99a893d7a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/globalgamemanagers.assets.resS"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/globalgamemanagers.assets.resS"
     },
     {
       "path": "YukonRP_Data/level0",
       "size": 2180,
       "sha256": "84372b3d9e0f8c60dbe53bcbfa957622d5b8ac615099c15a9045377ba851f73a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/level0"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/level0"
     },
     {
       "path": "YukonRP_Data/Managed/Assembly-CSharp.dll",
-      "size": 720384,
-      "sha256": "bbb86e050b110582b80c50b75727f820c0e8fe541c8fafd0655520ff3cb270ed",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/Assembly-CSharp.dll"
+      "size": 728576,
+      "sha256": "7d739a28f19d34d01257d0d4e5fb9a9fab78ebbcc338960c171b53e4cdaf76e6",
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/Assembly-CSharp.dll"
     },
     {
       "path": "YukonRP_Data/Managed/Mono.Security.dll",
       "size": 241152,
       "sha256": "75f477768ce086cd7e37c9db117bc911f2cff5be8b4d2a1fdb615a2e46e8eb7f",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/Mono.Security.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/Mono.Security.dll"
     },
     {
       "path": "YukonRP_Data/Managed/mscorlib.dll",
       "size": 4632064,
       "sha256": "7db77b17bc71df253de87136fb3f28162b773ba50ecde99e871c7827cab1d968",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/mscorlib.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/mscorlib.dll"
     },
     {
       "path": "YukonRP_Data/Managed/netstandard.dll",
       "size": 90112,
       "sha256": "6ae62e082dc494a2433984177f60ca4db5fae69b1f360a8b33754172b310b8c5",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/netstandard.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/netstandard.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.ComponentModel.Composition.dll",
       "size": 257024,
       "sha256": "ab6897393afcdbedcf81d6d0873d6f146c7094e1ae44a4b9e824ab07b4c47601",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.ComponentModel.Composition.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.ComponentModel.Composition.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Configuration.dll",
       "size": 124928,
       "sha256": "20a61177f25a5025165410187d79e4f90d2562450dc9b6050b128e1409b811ae",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Configuration.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Configuration.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Core.dll",
       "size": 1113088,
       "sha256": "e8548b0b67e0684c11e74211f4a412b18c74b91ee4a00d2b633cfced1fb10460",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Core.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Core.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Data.DataSetExtensions.dll",
       "size": 29696,
       "sha256": "1820baedd531ac99586ac678cedf8ab2a75529b16621ca41b991620699072456",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Data.DataSetExtensions.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Data.DataSetExtensions.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Data.dll",
       "size": 2125312,
       "sha256": "d64e1c1efa76cefaac1f676bd865bd0064f4e30456982dd8d86a785ba55dffa9",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Data.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Data.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.dll",
       "size": 2641920,
       "sha256": "7055157121382c62e458e4e3cce81642af9c17ff7a55d0f5779dc2f54f8d4643",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Drawing.dll",
       "size": 489984,
       "sha256": "4a2dc10ccb21d4b596a6f7b09a26f7cff463a35ef4e8f1678d56ebba1b8bfe59",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Drawing.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Drawing.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.EnterpriseServices.dll",
       "size": 44544,
       "sha256": "7e168abf96d06314b2b88092f2a6895a90d03c135fc49b4f8b85ef0ba48477c4",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.EnterpriseServices.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.EnterpriseServices.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.IO.Compression.dll",
       "size": 114688,
       "sha256": "35a51970b34aaeed585ca1cf8e5052ebcc61ba45ef579b69980f07bebae095a7",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.IO.Compression.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.IO.Compression.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.IO.Compression.FileSystem.dll",
       "size": 18432,
       "sha256": "8a720b1831a1b299bf0405085dc3f8e29f23827440bc3e29c3c69f75613750d2",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.IO.Compression.FileSystem.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.IO.Compression.FileSystem.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Net.Http.dll",
       "size": 122880,
       "sha256": "22141b322212ccf6c68c8f5bca94def7dceade114cd600aae6a074fb9b54e295",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Net.Http.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Net.Http.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Numerics.dll",
       "size": 119296,
       "sha256": "12310ac4c85d0b80b7b4153d44408da30b892949a165ea9df561b6ca4217353b",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Numerics.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Numerics.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Runtime.Serialization.dll",
       "size": 934400,
       "sha256": "dee0ded8a333aec2d24d4bd4e62f8a8ef5d2eeb5bf3ac3a7e7b0740b59c35b79",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Runtime.Serialization.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Runtime.Serialization.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Security.dll",
       "size": 320000,
       "sha256": "4a4b55aeb7221d932e5321c91827057de164be5a5996ec6998dfe773392c54bf",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Security.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Security.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.ServiceModel.Internals.dll",
       "size": 215040,
       "sha256": "33ec33c70fdf85306994e34670fa2db73b66ed2b465840b25d8f05cd33b1545f",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.ServiceModel.Internals.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.ServiceModel.Internals.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Transactions.dll",
       "size": 35328,
       "sha256": "0f3c1aae9dd7f00e95c6ddc476b20039c4f7f7801cfbc3918afd8faf52e51c12",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Transactions.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Transactions.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Xml.dll",
       "size": 3160064,
       "sha256": "a6849bf3dd8b0a52d6d9979635de12fb5440ebc26e28dcf3ca854bfe4ecf07fd",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Xml.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Xml.dll"
     },
     {
       "path": "YukonRP_Data/Managed/System.Xml.Linq.dll",
       "size": 136704,
       "sha256": "70818c103493641ca927d989603cdbf53f18bb4e260675d291fa88a79e492fcf",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/System.Xml.Linq.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/System.Xml.Linq.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AccessibilityModule.dll",
       "size": 51112,
       "sha256": "46a2abe15f77fc5fd505fb1e25264561e74c9419c6e60d8c61f1d9b50df79605",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AccessibilityModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AccessibilityModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll",
       "size": 125352,
       "sha256": "20a23801a4226428c3fe68a849f41da5a8461fd5b5d38b210b463eada82068bf",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AdaptivePerformanceModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AIModule.dll",
       "size": 77232,
       "sha256": "7b43eb6318288bc54868a28678bd7e79e112b42f66e0ec1b677a0d5aabc1276b",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AIModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AIModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AMDModule.dll",
       "size": 21936,
       "sha256": "34120cca902dc5374bedcab51d58d605297d9a31a7ae6b7cfff822609849c643",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AMDModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AMDModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AndroidJNIModule.dll",
       "size": 121776,
       "sha256": "ef86e7f45a092bbb046b0e331d45f296e30416d507183a88b05cfdc4e94311ce",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AndroidJNIModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AndroidJNIModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AnimationModule.dll",
       "size": 225704,
       "sha256": "e65e4671dede1bf5612fe91da4243380947f23239755fa6427d4b718053177fb",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AnimationModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AnimationModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ARModule.dll",
       "size": 25520,
       "sha256": "a52ab06c89786bbd055f0d15702b0e70678d1cfd8de975c51fa4ef10b5f8c381",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ARModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ARModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AssetBundleModule.dll",
       "size": 41904,
       "sha256": "f9f1343006fc0fd14309c7af0db979429ccd38acb47a97ec509d7ee513aef0f3",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AssetBundleModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AssetBundleModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.AudioModule.dll",
       "size": 142760,
       "sha256": "d582f7ab39880b1bd39a4f44aca12e8078a19b2bfd5a6c0934f75923d8dbea1e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.AudioModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.AudioModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ClothModule.dll",
       "size": 36272,
       "sha256": "9598e4ceabc6e5cf247ed058b212c159f7540ca44cbf3552f03f215db9737147",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ClothModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ClothModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ClusterInputModule.dll",
       "size": 28072,
       "sha256": "74e2d126938392a96ef712b867743f3a9ac64fc8abb5fb5c3918346f01fc293e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ClusterInputModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ClusterInputModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ClusterRendererModule.dll",
       "size": 26536,
       "sha256": "753e76710a390723c3c7a5a36d7a698bd7dc284bccb99123e7d4a6fc143a503e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ClusterRendererModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ClusterRendererModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ContentLoadModule.dll",
       "size": 32688,
       "sha256": "8c27051744583568513823ba36b3c810d6f4418db8766c1186899adf6e811010",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ContentLoadModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ContentLoadModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.CoreModule.dll",
       "size": 1986472,
       "sha256": "653ddbfec72564892bd5447925c457d47113b25912f3942cd7690ad7855746a5",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.CoreModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.CoreModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.CrashReportingModule.dll",
       "size": 26536,
       "sha256": "182ff6fefd878632123978d8e4ce4c717ac7c890a98195e3bc4f51b8be46f9f5",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.CrashReportingModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.CrashReportingModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.DirectorModule.dll",
       "size": 41904,
       "sha256": "1ecf9588275fe9870139d26317ce266679a56a3d16d159e6100ec59983077393",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.DirectorModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.DirectorModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.dll",
       "size": 197552,
       "sha256": "c0a72211ecf3cb2cd8185f866792c6a66260ed4799886c1ec4ded0e2182fb6f8",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.DSPGraphModule.dll",
       "size": 31664,
       "sha256": "6052ae9f5eb9fdcf718e6f32761061ac65c29bbc5a8624e066dcaf000e524cc1",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.DSPGraphModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.DSPGraphModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.GameCenterModule.dll",
       "size": 46000,
       "sha256": "cefae53fa3fddb2c816a9f5683123baccc03343414f26130644dd95768a0868a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.GameCenterModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.GameCenterModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.GIModule.dll",
       "size": 24496,
       "sha256": "dfaeddf4df69dd825520ac30d89469462180a871d427b2c1fb481e8d0a77085c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.GIModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.GIModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll",
       "size": 14248,
       "sha256": "c331d7a972da2a0ebfa77e14edd77b84f01b477d830c9dffea1ecc73400e107e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.GraphicsStateCollectionSerializerModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.GridModule.dll",
       "size": 30632,
       "sha256": "d8ea84f0880f7c87be9bc718997a2fa43a2461f6152e10b334a3d1f8c0ffc207",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.GridModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.GridModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.HierarchyCoreModule.dll",
       "size": 109480,
       "sha256": "7633ccad29a5434ef240133c6c8ec14eeb155b49ee0c28bd426e103290ca7440",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.HierarchyCoreModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.HierarchyCoreModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.HierarchyModule.dll",
       "size": 102320,
       "sha256": "aa767925db2554cdb1075d4a0dc95c6dd873a528b378592c70183352517b1833",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.HierarchyModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.HierarchyModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.HotReloadModule.dll",
       "size": 24496,
       "sha256": "87b834dc92e8d698b8e38f614af5af8c65d06a68e6ff6c3ab45486707d382dbc",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.HotReloadModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.HotReloadModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.IdentifiersModule.dll",
       "size": 16808,
       "sha256": "138ffb7d2f17d6b74655ff243a68bbc9331d2b17b4f3fe55918512a19ac37787",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.IdentifiersModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.IdentifiersModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ImageConversionModule.dll",
       "size": 31144,
       "sha256": "eb96943d043c8e8b11a49e8134911fe1d3324cc16ae4e8c6b61aced7c4102044",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ImageConversionModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ImageConversionModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.IMGUIModule.dll",
       "size": 214440,
       "sha256": "79e40d12be9badd91a5226cd63ab30aa4e991181fef43d2cd28d4753a942b8c1",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.IMGUIModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.IMGUIModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.InputForUIModule.dll",
       "size": 58288,
       "sha256": "abf99e1b480933c70bbc396fff1b9c4a4f841716d79309cd533a459b4dc2b799",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.InputForUIModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.InputForUIModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.InputLegacyModule.dll",
       "size": 45488,
       "sha256": "e4d4e56b6faaf27ce02595a4f2959234771b744996326c460247bb1cf91a0b59",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.InputLegacyModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.InputLegacyModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.InputModule.dll",
       "size": 28592,
       "sha256": "9e185cf8c0c2717e6e41bddc628ba6070f6c917d27ce1f106d071f2a63f399dd",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.InputModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.InputModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.InsightsModule.dll",
       "size": 14256,
       "sha256": "971cf8c73bf6af57ac51f7b1f66d39748bce20f7bef7ccadd4b5a9b19fa5010f",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.InsightsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.InsightsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.JSONSerializeModule.dll",
       "size": 27048,
       "sha256": "ed71912195c1d30e76b8b580d06775b9280fde8ff05018348eced3f7338e0e6a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.JSONSerializeModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.JSONSerializeModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.LocalizationModule.dll",
       "size": 27056,
       "sha256": "dc9d04d3aacde52dd62e0799a64e334d6b4ee4686c3283c86021ca459e5e7108",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.LocalizationModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.LocalizationModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.MarshallingModule.dll",
       "size": 83888,
       "sha256": "a28ac2ad96fe75e17092399b25126f79240873574d4ac00af2cc50e3f8ba50cc",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.MarshallingModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.MarshallingModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.MultiplayerModule.dll",
       "size": 17832,
       "sha256": "24321b94742c6cd7944dda209f6c8ebe7958ad5103e9b03a2d8ab11ef7a0ebb6",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.MultiplayerModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.MultiplayerModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.NVIDIAModule.dll",
       "size": 40880,
       "sha256": "05b52f52b240c0cfe1b72fa950d861d75cf10ff53a92d0f4fa8035b9f9860205",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.NVIDIAModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.NVIDIAModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ParticleSystemModule.dll",
       "size": 172456,
       "sha256": "8914ae9d5e4233b5c8e29d4c6db0f0788af51ed094e7d3665cdb12fa154156cc",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ParticleSystemModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ParticleSystemModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.PerformanceReportingModule.dll",
       "size": 25000,
       "sha256": "70097125cb279694eb5c7e869b9d1845d3c80cbd2405c696af84ad4f02566471",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.PerformanceReportingModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.PerformanceReportingModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.Physics2DModule.dll",
       "size": 586152,
       "sha256": "5cc1cdc90d18b2b5497c37f3aa5542d7a1165c9f6752ecb77d475963abbd8b6f",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.Physics2DModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.Physics2DModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll",
       "size": 14248,
       "sha256": "f853e240b0f9036f953da6c87a2cdb6c0474d0a57b442a95b5e338e421d773df",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.PhysicsBackendPhysXModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.PhysicsModule.dll",
       "size": 183720,
       "sha256": "61c389f2cb126641dce60d3b134a09767b6b0e15ccc6c9378bb91b9d358d0db7",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.PhysicsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.PhysicsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.PropertiesModule.dll",
       "size": 134064,
       "sha256": "4da16b02791a4d9953470ae05a92ce333f55c1e6a56bc3f1e3ad2eb84a07e2cd",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.PropertiesModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.PropertiesModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.RenderAs2DModule.dll",
       "size": 25520,
       "sha256": "48efd5de425af1d959d7dfaee95ae28e171eeb84048ff1c74870abee0fae11d8",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.RenderAs2DModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.RenderAs2DModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll",
       "size": 24496,
       "sha256": "e34e3fea1b97b6907811bbdd7bfaf4d29d92895c2db4750405c38ec7956826af",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ScreenCaptureModule.dll",
       "size": 26544,
       "sha256": "aa39f4631e3d3a80e0e93a86e4334cc2c1ebf21811d45486bc126834051b37d2",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ScreenCaptureModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ScreenCaptureModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ShaderRuntimeModule.dll",
       "size": 25520,
       "sha256": "a5d680f9bd0c4790c675497ed6b779e03aedb9e79f878ec0ae1f25db24ffc818",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ShaderRuntimeModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ShaderRuntimeModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll",
       "size": 24496,
       "sha256": "e1ed21213679f47a8a134589637ecdd5297ca337145f6420123f9bb67868b516",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.ShaderVariantAnalyticsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.SharedInternalsModule.dll",
       "size": 38320,
       "sha256": "39a5b17be4244cef57ec2e9d93c0fdac7fc06e7bf119e7bd82f65741cb674924",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.SharedInternalsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.SharedInternalsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.SpriteMaskModule.dll",
       "size": 28592,
       "sha256": "eb971efa2bdcad8b4ae49bb0db83bbbd770de82714faf58626d1d0a10500d037",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.SpriteMaskModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.SpriteMaskModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.SpriteShapeModule.dll",
       "size": 32680,
       "sha256": "d3e31356ff84e8f9618045d89b9e554e4de95df9255dc01354ef3b4744bfa805",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.SpriteShapeModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.SpriteShapeModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.StreamingModule.dll",
       "size": 26032,
       "sha256": "918aa96ffd31165646ca862f7c64b77ca5f790ae69bf551bb7056a6d3497cb97",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.StreamingModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.StreamingModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.SubstanceModule.dll",
       "size": 29104,
       "sha256": "58cbfaacc8e06a25254e78febbe46c49b091fcb21e19f41369bc7ae6645cc712",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.SubstanceModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.SubstanceModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.SubsystemsModule.dll",
       "size": 42408,
       "sha256": "1ad7de1f0b7e85009f98f98d3de89eef49dec27e86d0ce02483270432d5cdc62",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.SubsystemsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.SubsystemsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TerrainModule.dll",
       "size": 134064,
       "sha256": "9587a744661be73082c59ead3a0883d5f13b702616c74df9dab8e8ee512abe45",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TerrainModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TerrainModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TerrainPhysicsModule.dll",
       "size": 25520,
       "sha256": "188296aa48159c6e11aa26296ef8440e020c16983ff0eea43e73113c4c8db19f",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TerrainPhysicsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TerrainPhysicsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll",
       "size": 91560,
       "sha256": "41410452c073e2df022540dce31b7f9945758efc8bad3cfaf8dffb1fb5e5129e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TextCoreFontEngineModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll",
       "size": 334760,
       "sha256": "0166b0cb55dde507fa01613fe744ee1b6953ceaaa76fb09d9dcbd5820eb4f616",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TextCoreTextEngineModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TextRenderingModule.dll",
       "size": 39344,
       "sha256": "cee846fb27d82837d288088dc65e4cecf6e9af4f6194ebfd5b3fdf5ff7209087",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TextRenderingModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TextRenderingModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TilemapModule.dll",
       "size": 58800,
       "sha256": "c43fb5d1e2c5ae575a90d9ca2caaa3f27666a1b4630816a7a7b1605148398d36",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TilemapModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TilemapModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.TLSModule.dll",
       "size": 32168,
       "sha256": "ad2904c01371b72dcb1121fcfb9a0fbee63513bca78144e85093da6bc4c814dd",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.TLSModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.TLSModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UIElementsModule.dll",
       "size": 2461616,
       "sha256": "3d8abed3886d84511b706cd43c22641036d33c8d3e418ddf0a04bd9655f32c3c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UIElementsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UIElementsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UIModule.dll",
       "size": 50096,
       "sha256": "de2490c330f92ffd52bbefedec12862bdcda96dbc6a9e0f25b76ce7a45e6e39c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UIModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UIModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UmbraModule.dll",
       "size": 24496,
       "sha256": "b2b7347c6878f4e50b470d293ce5a6a427840bedf509b419231fcefec4ac75a6",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UmbraModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UmbraModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll",
       "size": 35752,
       "sha256": "d2332415df275df2609805ba2b00547ac0eda64dc4b0b9510c5060b3940f073c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityAnalyticsCommonModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityAnalyticsModule.dll",
       "size": 60848,
       "sha256": "7931eaa10c93bbf82ac82d5cd107e7071018b218b852d4560e4a3425d194662c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityAnalyticsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityAnalyticsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityConnectModule.dll",
       "size": 27568,
       "sha256": "cfeb6cd2d75d2d81f794da29ba79fb4f3c61c9687f566939fa9ad97d9bf804ed",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityConnectModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityConnectModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityConsentModule.dll",
       "size": 16296,
       "sha256": "ffa0292d63a888e46c0ec2ec627cdd3fee762a02ebb40df81aa38cd3ae8aa807",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityConsentModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityConsentModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityCurlModule.dll",
       "size": 26024,
       "sha256": "2ae35032049a4e3f383de668ff6d69ca619ffe49787188e888cf1433d60fd3f2",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityCurlModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityCurlModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll",
       "size": 28584,
       "sha256": "2958f392349e43b1b719fc8e00e116e465dea16f6d5effb0d8bd5c75905007cc",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestAssetBundleModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll",
       "size": 28584,
       "sha256": "ff48d3ec018ed91a0f830a3e8c1850b4e371c94f336ab3fe862089274f69bcc8",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestAudioModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityWebRequestModule.dll",
       "size": 70064,
       "sha256": "aa2b7d51d740b1816de6068d2995777bc1d4520e52c99f6fe2f3d7d7a1067bc6",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll",
       "size": 27560,
       "sha256": "56eb5cde65735bfc99576df5753b634c8da2ff01d4477cf79bb210e265d5fe2b",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestTextureModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll",
       "size": 36776,
       "sha256": "1c434bca85fdbc14fb2a122f340fc685b395ba3b953ba62397793b3fd9fd9c39",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.UnityWebRequestWWWModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.VectorGraphicsModule.dll",
       "size": 257968,
       "sha256": "1e433e76f799cf9f975eb813b3d7bebeaadfd49bda4b28dbec4707960ccdb1d4",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.VectorGraphicsModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.VectorGraphicsModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.VehiclesModule.dll",
       "size": 31656,
       "sha256": "4b8a245334599528b1986af1512b4ef15fc99f4829ceced2fa1fa82497e66c09",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.VehiclesModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.VehiclesModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.VFXModule.dll",
       "size": 78256,
       "sha256": "d1bd0e2567df8748771c90344fa96ffdeb0885f7a0f1511c2233fe89940b79f0",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.VFXModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.VFXModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.VideoModule.dll",
       "size": 49072,
       "sha256": "1b99d7a96c85fb347c6389a694add7d2339f8ba8a6ffcb2ff1dd67b96b41d36d",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.VideoModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.VideoModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.VirtualTexturingModule.dll",
       "size": 42928,
       "sha256": "715b3b718cb536b205d7070278ed6373be1e07c5fe963c0f2cce4423a8c35560",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.VirtualTexturingModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.VirtualTexturingModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.VRModule.dll",
       "size": 31656,
       "sha256": "bd90d689d3afacd5a4d6bbb9144a23537771cf9ee94c0ea414a800108ab71511",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.VRModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.VRModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.WindModule.dll",
       "size": 26544,
       "sha256": "323cce4bb96547db3f25daa3e4c9f7f74cbbb6e4bdf311c4de9116086e5d9d3a",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.WindModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.WindModule.dll"
     },
     {
       "path": "YukonRP_Data/Managed/UnityEngine.XRModule.dll",
       "size": 88496,
       "sha256": "8abdb1549cb454198fe4ea93e55ed58bd62510b87808f42cf0922a07d8354cc1",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Managed/UnityEngine.XRModule.dll"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Managed/UnityEngine.XRModule.dll"
     },
     {
       "path": "YukonRP_Data/resources.assets",
       "size": 14348586,
       "sha256": "fe9c16587887f203f6790eb554fb8da908ef18255d6ed93802d8cfda5b050e8e",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/resources.assets"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/resources.assets"
     },
     {
       "path": "YukonRP_Data/Resources/unity default resources",
       "size": 5883716,
       "sha256": "32b58bdb9cf090212b46a8ca7436dcdae89e4ef43e9d55a835233c21d1347734",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Resources/unity%20default%20resources"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Resources/unity%20default%20resources"
     },
     {
       "path": "YukonRP_Data/Resources/unity_builtin_extra",
       "size": 887924,
       "sha256": "53d8cb7a7d29d907b5925572489466852802aded2b53cf60755414fc26e12546",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/Resources/unity_builtin_extra"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/Resources/unity_builtin_extra"
     },
     {
       "path": "YukonRP_Data/RuntimeInitializeOnLoads.json",
       "size": 174,
       "sha256": "8238168e38bc6dda1327433b0771d41f7ca1d29deedb016a42e22d3eda42f9f9",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/RuntimeInitializeOnLoads.json"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/RuntimeInitializeOnLoads.json"
     },
     {
       "path": "YukonRP_Data/ScriptingAssemblies.json",
       "size": 3163,
       "sha256": "c71237b688554bbc092453ca07736f826929d43d30d07a76e70bc852c0bb8b56",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/ScriptingAssemblies.json"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/ScriptingAssemblies.json"
     },
     {
       "path": "YukonRP_Data/sharedassets0.assets",
       "size": 7920,
       "sha256": "454b8787bfd5bcbfd6a889b1b4e41a69e72289f3331ac0046c08575127e2902c",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/sharedassets0.assets"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/sharedassets0.assets"
     },
     {
       "path": "YukonRP_Data/sharedassets0.assets.resS",
       "size": 524288,
       "sha256": "393efe6399536384aa91bdfc4e64f244b4d3e1fbb6a4ff145c483ffee64ccb36",
-      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/b8aac59bbe79aa5f068d785625a2e501afe4aad7/files/YukonRP_Data/sharedassets0.assets.resS"
+      "url": "https://raw.githubusercontent.com/oleksiikolovanov-coder/yukon-client/de80aef6b724ba93e5cfa4ab7005ef399351c58c/files/YukonRP_Data/sharedassets0.assets.resS"
     }
   ]
 }
